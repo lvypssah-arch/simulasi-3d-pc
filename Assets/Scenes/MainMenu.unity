@@ -8229,7 +8229,7 @@ MonoBehaviour:
   uiSource: {fileID: 1924223264}
   musicSource: {fileID: 1924223263}
   hoverClip: {fileID: 0}
-  clickClip: {fileID: 0}
+  clickClip: {fileID: 8300000, guid: b45e1bfdb47fcb544bbf142dff762127, type: 3}
   musicClip: {fileID: 0}
 --- !u!4 &1924223266
 Transform:
