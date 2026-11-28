@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-// Membuat Pause Menu, Result Screen, Panduan, dan penyesuaian Top Bar otomatis di setiap scene level
+// Membuat Pause Menu, Result Screen, Panduan, Top Bar, layar Monitor, dan jalur kabel power otomatis di setiap scene level
 // (scene yang punya HUDController). Tidak perlu menambah apa pun di scene.
 public static class GameplayUIBootstrap
 {
@@ -24,5 +24,7 @@ public static class GameplayUIBootstrap
         go.AddComponent<PauseMenu>();
         go.AddComponent<GuidePanel>();
         go.AddComponent<GameplayTopBar>();
+        go.AddComponent<MonitorDisplay>();
+        go.AddComponent<PowerCableRoute>();
     }
 }

@@ -17,8 +17,8 @@ public static class GameLevels
 
     public static readonly Info[] All =
     {
-        new Info(1, "LEVEL ENTRY",   "Rakit PC langkah demi langkah dengan panduan hologram.", "Level_Entry",  "Entry"),
-        new Info(2, "LEVEL ADVANCE", "Rakit PC tanpa hologram panduan. Petunjuk tersedia lewat tombol HINT.", "LevelAdvance", "Advance"),
+        new Info(1, "LEVEL ENTRY",   "Rakit PC pemula Intel Core i3 dengan panduan hologram di setiap langkah.", "Level_Entry",  "Entry"),
+        new Info(2, "LEVEL ADVANCE", "Rakit PC performa tinggi Intel Core i7 tanpa hologram. HINT mengurangi skor.", "LevelAdvance", "Advance"),
     };
 
     public static bool IsLocked(Info i)

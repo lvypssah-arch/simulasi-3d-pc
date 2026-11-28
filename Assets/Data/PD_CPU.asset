@@ -13,13 +13,14 @@ MonoBehaviour:
   m_Name: PD_CPU
   m_EditorClassIdentifier: 
   type: 2
-  displayName: CPU
-  description: Otak komputer, memproses semua instruksi.
-  specs: '6 inti 12 thread, 4,4 GHz
+  displayName: Intel Core i3
+  description: Otak komputer, memproses semua instruksi. Prosesor kelas pemula.
+  specs: '4 inti 8 thread, 4,3 GHz
 
-    TDP 65 W, soket LGA1700
-
-'
+    TDP 60 W, soket LGA1700'
   icon: {fileID: 21300000, guid: 83ae555792790954da43632e8d6cab84, type: 3}
-  prefab: {fileID: 2486988647374932861, guid: bbcceb252ab6d194d8e76de90d548c43, type: 3}
+  prefab: {fileID: 9107071387924656529, guid: 7994ae7594326144ea3b8b80795274a9, type: 3}
   copies: 1
+  perfTier: 1
+  socket: LGA1700
+  watts: 60

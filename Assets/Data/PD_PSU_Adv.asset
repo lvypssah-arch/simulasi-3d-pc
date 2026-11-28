@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cc55c1a1686941bdbb0467a4308f4, type: 3}
+  m_Name: PD_PSU_Adv
+  m_EditorClassIdentifier: 
+  type: 6
+  displayName: Power Supply
+  description: Mengubah listrik dinding menjadi daya komponen. Kapasitas besar untuk
+    sistem performa tinggi.
+  specs: '750 W, 80+ Gold
+
+    Konektor 24-pin dan PCIe'
+  icon: {fileID: 21300000, guid: d4fa2f025cb355d4f8ad3e43121f2f48, type: 3}
+  prefab: {fileID: 5981195379108373685, guid: 2d58f623b2800044f9b93928ed9c31bc, type: 3}
+  copies: 1
+  perfTier: 0
+  socket: 
+  watts: 750

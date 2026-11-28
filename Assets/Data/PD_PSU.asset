@@ -15,8 +15,12 @@ MonoBehaviour:
   type: 6
   displayName: Power Supply
   description: Mengubah listrik dinding menjadi daya komponen.
-  specs: "550 W, 80+ Bronze\r                                ,Konektor 24-pin dan
-    PCIe\r\n"
+  specs: '450 W, 80+ Bronze
+
+    Konektor 24-pin dan PCIe'
   icon: {fileID: 21300000, guid: d4fa2f025cb355d4f8ad3e43121f2f48, type: 3}
-  prefab: {fileID: 231000737119349244, guid: ad85c955858df554ca62e7d8a02461c9, type: 3}
+  prefab: {fileID: 1263447725783437163, guid: 62ae3d8e3154fbd45a154431fbeb527f, type: 3}
   copies: 1
+  perfTier: 0
+  socket: 
+  watts: 450

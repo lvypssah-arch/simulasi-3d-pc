@@ -15,11 +15,12 @@ MonoBehaviour:
   type: 3
   displayName: Cooler CPU
   description: Heatsink pembuang panas dari CPU.
-  specs: 'Heatsink 9 sirip, TDP 95 W
+  specs: 'Heatsink standar, TDP 65 W
 
-    Kompatibel soket LGA1700
-
-'
+    Kompatibel soket LGA1700'
   icon: {fileID: 21300000, guid: 9201a01233f44854db70f357b3cfebe1, type: 3}
-  prefab: {fileID: 1980480986123201325, guid: a545440743865c049b8fd582c91c2816, type: 3}
+  prefab: {fileID: 686307599515363011, guid: 1391e119051d7d14f99c2c602df87407, type: 3}
   copies: 1
+  perfTier: 0
+  socket: LGA1700
+  watts: 65

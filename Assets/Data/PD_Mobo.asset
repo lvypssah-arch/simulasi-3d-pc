@@ -23,3 +23,6 @@ MonoBehaviour:
   icon: {fileID: 21300000, guid: 9e6f39a2319ab714e9fec79568b00223, type: 3}
   prefab: {fileID: 1065322178224532776, guid: c91622df17294eb4ba8b1fbcaad7e8a4, type: 3}
   copies: 1
+  perfTier: 0
+  socket: LGA1700
+  watts: 0

@@ -15,11 +15,12 @@ MonoBehaviour:
   type: 7
   displayName: SSD
   description: Penyimpanan permanen untuk sistem dan file.
-  specs: 'SATA 2,5 inci, 512 GB
+  specs: 'SSD 256 GB, 550 MB/s
 
-    Baca hingga 550 MB/s
-
-'
+    Kapasitas dasar, baca hingga 550 MB/s'
   icon: {fileID: 21300000, guid: f034ada5e6a2e9043868be3b51fef50a, type: 3}
-  prefab: {fileID: 203066083412573752, guid: 61ac0c50fb1981444a2d7026cad023b2, type: 3}
+  prefab: {fileID: 2775325272687015536, guid: 090a42a6f7917d54a930b4ed51abaad7, type: 3}
   copies: 1
+  perfTier: 0
+  socket: 
+  watts: 0

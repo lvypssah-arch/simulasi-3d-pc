@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cc55c1a1686941bdbb0467a4308f4, type: 3}
+  m_Name: PD_Cooler_Adv
+  m_EditorClassIdentifier: 
+  type: 3
+  displayName: Cooler CPU
+  description: Heatsink pembuang panas dari CPU. Kapasitas besar untuk CPU performa
+    tinggi.
+  specs: 'Heatsink tinggi, TDP 150 W
+
+    Kompatibel soket LGA1700'
+  icon: {fileID: 21300000, guid: 9201a01233f44854db70f357b3cfebe1, type: 3}
+  prefab: {fileID: 7140601102216537467, guid: fa63d34f8c051ff41b49df9c6f1f5663, type: 3}
+  copies: 1
+  perfTier: 0
+  socket: LGA1700
+  watts: 150

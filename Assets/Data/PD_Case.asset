@@ -14,12 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   type: 0
   displayName: Casing
-  description: Rangka yang melindungi semua komponen.
+  description: Rangka yang melindungi semua komponen. Kelas dasar untuk PC pemula.
   specs: 'Mid Tower ATX, panel kaca
 
-    Mendukung kipas 120 mm dan GPU panjang
-
-'
+    Mendukung kipas 120 mm dan GPU standar'
   icon: {fileID: 21300000, guid: defa71e06dccf8047923dcb0eea2b913, type: 3}
-  prefab: {fileID: 7022204374616035756, guid: 058e6056d36fc604f9820baf77df8dc0, type: 3}
+  prefab: {fileID: 9114191101109771748, guid: 003f4f8a93e719e45a01f6ae0f9f0711, type: 3}
   copies: 1
+  perfTier: 0
+  socket: 
+  watts: 0

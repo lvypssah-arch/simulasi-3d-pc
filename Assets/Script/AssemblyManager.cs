@@ -76,6 +76,15 @@ public class AssemblyManager : MonoBehaviour
 
     public bool IsHolding { get { return held != null; } }
 
+    // ---- data baca-saja untuk layar monitor dan Result Screen (tidak dipakai logika perakitan) ----
+    public IList<PartData> InstalledParts { get { return installedParts; } }
+    public int PlacedCount { get { return placed; } }
+    public int TotalSteps { get { return totalSteps; } }
+    public bool PowerStarted { get { return powerStarted; } }
+    public bool GuideVisible { get { return guideFromStart && showHologram; }   }   // Entry: true, Advance: false
+    public string NextPartName() { SocketPoint n = NextSlot(); return n != null ? NameOf(n.accepts) : ""; }
+    public PcProfile.Summary BuildSummary() { return PcProfile.Build(installedParts); }
+
     // urutan pemasangan yang disarankan (menentukan "langkah berikutnya")
     static readonly PartType[] Order =
     {
@@ -86,6 +95,7 @@ public class AssemblyManager : MonoBehaviour
 
     GameObject held;
     PartData heldData;
+    readonly List<PartData> installedParts = new List<PartData>();
     Light caseLight;
     readonly Dictionary<PartType, int> remaining = new Dictionary<PartType, int>();
     readonly List<SocketPoint> shown = new List<SocketPoint>();
@@ -582,6 +592,7 @@ public class AssemblyManager : MonoBehaviour
     void Success(SocketPoint s)
     {
         PartType type = heldData.type;
+        PartData installedData = heldData;
         GameObject part = held;
         Quaternion rot = InstallRotation(s);
         ClearHolograms();
@@ -608,6 +619,7 @@ public class AssemblyManager : MonoBehaviour
 
         remaining[type] = Remaining(type) - 1;
         placed++;
+        installedParts.Add(installedData);
         score += scoreCorrect;
         hud.SetScore(score);
         hud.SetProgress(placed, totalSteps);
@@ -786,16 +798,10 @@ public class AssemblyManager : MonoBehaviour
         Complete();
     }
 
+    // Teks monitor saat PC menyala: spesifikasi dari komponen yang benar-benar terpasang.
     string BuildBootText()
     {
-        var sb = new System.Text.StringBuilder();
-        sb.AppendLine("<b>SISTEM BERHASIL MENYALA</b>");
-        foreach (var p in parts)
-        {
-            string first = string.IsNullOrEmpty(p.specs) ? "" : p.specs.Split('\n')[0];
-            sb.AppendLine(p.displayName + " : " + first);
-        }
-        return sb.ToString();
+        return PcProfile.BootText(PcProfile.Build(installedParts));
     }
 
     // ------------------------------------------------------------ akhir level

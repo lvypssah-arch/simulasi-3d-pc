@@ -16,6 +16,14 @@ public class SeatedLook : MonoBehaviour
     [Range(0.3f, 1f)] public float startZoom = 0.6f;     // 1 = jarak lama, makin kecil makin dekat
     public float startMinPitch = 22f;                    // sudut turun minimal saat mulai (derajat)
 
+    [Header("Pusat pandang")]
+    // Keyboard dan mouse sekarang ada di depan monitor (jauh dari casing). Kalau posisi barunya dipakai,
+    // pusat pandang ikut bergeser dan POV berubah. Karena itu, untuk perhitungan POV saja, kedua slot
+    // dianggap masih di posisi lama (dekat casing). Posisi keyboard dan mouse yang asli tidak berubah.
+    public bool useLegacyKeyboardMousePos = true;
+    public Vector3 legacyKeyboardPos = new Vector3(0.1649f, 1.1691f, 1.3809f);
+    public Vector3 legacyMousePos = new Vector3(-0.1380f, 1.1691f, 1.3750f);
+
     [Header("Rotasi (klik kanan + geser)")]
     public float rotateSpeed = 3f;
     public float yawLimit = 150f;                        // batas putar kiri/kanan dari posisi awal
@@ -93,9 +101,15 @@ public class SeatedLook : MonoBehaviour
                 foreach (var s in m.allSockets)
                 {
                     if (s == null) continue;
-                    if (first) { b = new Bounds(s.transform.position, Vector3.zero); first = false; }
-                    else b.Encapsulate(s.transform.position);
-                    minY = Mathf.Min(minY, s.transform.position.y);
+                    Vector3 sp = s.transform.position;
+                    if (useLegacyKeyboardMousePos)
+                    {
+                        if (s.accepts == PartType.Keyboard) sp = legacyKeyboardPos;
+                        else if (s.accepts == PartType.Mouse) sp = legacyMousePos;
+                    }
+                    if (first) { b = new Bounds(sp, Vector3.zero); first = false; }
+                    else b.Encapsulate(sp);
+                    minY = Mathf.Min(minY, sp.y);
                 }
                 if (!first) { center = b.center; tableY = minY; }
             }

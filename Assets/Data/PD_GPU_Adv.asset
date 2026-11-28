@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cc55c1a1686941bdbb0467a4308f4, type: 3}
+  m_Name: PD_GPU_Adv
+  m_EditorClassIdentifier: 
+  type: 5
+  displayName: GPU
+  description: Memproses gambar dan tampilan di layar. Kelas performa tinggi.
+  specs: '12 GB GDDR6X, PCIe x16
+
+    Output HDMI dan DisplayPort'
+  icon: {fileID: 21300000, guid: 7fd62ebc91ec0774586fc73b169b558f, type: 3}
+  prefab: {fileID: 7957025145966040639, guid: cef81b219af264249968b17500a12ea8, type: 3}
+  copies: 1
+  perfTier: 3
+  socket: 
+  watts: 320

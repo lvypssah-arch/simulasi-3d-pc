@@ -941,6 +941,8 @@ MonoBehaviour:
   infoColor: {r: 0.1, g: 0.45, b: 0.85, a: 0.92}
   successColor: {r: 0.13, g: 0.7, b: 0.4, a: 0.92}
   errorColor: {r: 0.85, g: 0.15, b: 0.2, a: 0.95}
+  moveToastToBottom: 1
+  toastBottomOffset: {x: 0, y: 250}
 --- !u!1 &93151516
 GameObject:
   m_ObjectHideFlags: 0
@@ -1155,7 +1157,7 @@ Transform:
   m_GameObject: {fileID: 162631876}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.24711442, y: 0, z: 0.3040285}
+  m_LocalPosition: {x: -2.239015, y: 0, z: -0.5013741}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4937,16 +4939,16 @@ MonoBehaviour:
     m_Bits: 64
   hologramMaterial: {fileID: 2100000, guid: 0409213301512d64a99d529df5464393, type: 2}
   parts:
-  - {fileID: 11400000, guid: c108894b484e56447839cb2861331a79, type: 2}
+  - {fileID: 11400000, guid: 82e33a8514b9ab64c82b81a98cab9990, type: 2}
   - {fileID: 11400000, guid: 9aa7befc112bc854387b14a4b6f208c8, type: 2}
-  - {fileID: 11400000, guid: 5a31a8231e0591b4b8bdd5dcd7663246, type: 2}
-  - {fileID: 11400000, guid: 5d4b9ead9860e874198be8064344b849, type: 2}
-  - {fileID: 11400000, guid: 4b4d47799745d0f469237e511908b9eb, type: 2}
-  - {fileID: 11400000, guid: 9de4ef433e34bf249b1603658d4d032b, type: 2}
-  - {fileID: 11400000, guid: d02d8c491068ba74e8ff197eeb729610, type: 2}
-  - {fileID: 11400000, guid: 289622a448055c84183fc1da06520c1c, type: 2}
-  - {fileID: 11400000, guid: 1de1ae0f8179f9842b1b40f8779168b7, type: 2}
-  - {fileID: 11400000, guid: f8976e9a52283be4593e9d056f003931, type: 2}
+  - {fileID: 11400000, guid: 5d608825297e24f499dbc50e541a63f5, type: 2}
+  - {fileID: 11400000, guid: abf00705dfb016542bee8f0bdf027959, type: 2}
+  - {fileID: 11400000, guid: 01fb97b955a2b9d4782dbf7e415e6c8f, type: 2}
+  - {fileID: 11400000, guid: 1505a66192d9c5e42944aaedd81b7132, type: 2}
+  - {fileID: 11400000, guid: 3e08e38023066fd469b5e7a09986def9, type: 2}
+  - {fileID: 11400000, guid: f7ae14436c0b6cf478d2993cf411984d, type: 2}
+  - {fileID: 11400000, guid: 8797e817d3dbd19478143f6451a5adea, type: 2}
+  - {fileID: 11400000, guid: 061a7099df635bd48a4d281d0c3841e0, type: 2}
   - {fileID: 11400000, guid: 3d49c8c0ac218224fbd387f8b11e8295, type: 2}
   - {fileID: 11400000, guid: bed944879c4fe8b47bfcff74613ad66a, type: 2}
   allSockets:
@@ -6329,7 +6331,7 @@ Transform:
   m_GameObject: {fileID: 1146088378}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.55, y: 0, z: 0.30999994}
+  m_LocalPosition: {x: -1.9261295, y: 0, z: -0.4954027}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7174,6 +7176,9 @@ MonoBehaviour:
   useTransformAsStart: 1
   startZoom: 0.6
   startMinPitch: 22
+  useLegacyKeyboardMousePos: 1
+  legacyKeyboardPos: {x: 0.1649, y: 1.1691, z: 1.3809}
+  legacyMousePos: {x: -0.138, y: 1.1691, z: 1.375}
   rotateSpeed: 3
   yawLimit: 55
   pitchLimit: {x: -5, y: 55}

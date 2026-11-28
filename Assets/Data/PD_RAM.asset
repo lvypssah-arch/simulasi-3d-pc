@@ -17,9 +17,10 @@ MonoBehaviour:
   description: Memori sementara untuk data yang sedang dipakai.
   specs: 'DDR4 8 GB, 3200 MHz
 
-    Dipasang berpasangan (2 slot)
-
-'
+    Satu modul (single channel)'
   icon: {fileID: 21300000, guid: 4dc7480b18c5e3f4f8af9a94aa25174a, type: 3}
   prefab: {fileID: 3345180148937852679, guid: c5e2bfc6ad82e5840872475f568e68ce, type: 3}
-  copies: 2
+  copies: 1
+  perfTier: 0
+  socket: 
+  watts: 0

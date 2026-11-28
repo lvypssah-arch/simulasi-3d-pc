@@ -17,9 +17,10 @@ MonoBehaviour:
   description: Menyalurkan daya dari PSU ke motherboard.
   specs: '24-pin ATX, panjang 30 cm
 
-    Menghubungkan PSU ke motherboard
-
-'
+    Menghubungkan PSU ke motherboard'
   icon: {fileID: 21300000, guid: 36227f05c5ee7484c9c4695f2d73d67c, type: 3}
-  prefab: {fileID: 8026147805515033921, guid: 4e58b095058ca104a87a2c698e398b46, type: 3}
+  prefab: {fileID: 6477139436569186319, guid: bfb0642f7ddaf1e47945ec551289303d, type: 3}
   copies: 1
+  perfTier: 0
+  socket: 
+  watts: 0

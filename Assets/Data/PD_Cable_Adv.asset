@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cc55c1a1686941bdbb0467a4308f4, type: 3}
+  m_Name: PD_Cable_Adv
+  m_EditorClassIdentifier: 
+  type: 9
+  displayName: Cable Power 24 Pin
+  description: Menyalurkan daya dari PSU ke motherboard.
+  specs: '24-pin ATX, panjang 30 cm
+
+    Menghubungkan PSU ke motherboard'
+  icon: {fileID: 21300000, guid: 36227f05c5ee7484c9c4695f2d73d67c, type: 3}
+  prefab: {fileID: 4375600245272327936, guid: d9f401033cc83bb419bd19fe1e652e20, type: 3}
+  copies: 1
+  perfTier: 0
+  socket: 
+  watts: 0

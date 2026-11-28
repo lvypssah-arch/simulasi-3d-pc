@@ -14,12 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   type: 5
   displayName: GPU
-  description: Memproses gambar dan tampilan di layar.
-  specs: '8 GB GDDR6, PCIe x16
+  description: Memproses gambar dan tampilan di layar. Kelas pemula.
+  specs: '4 GB GDDR6, PCIe x16
 
-    Dua kipas, output HDMI dan DisplayPort
-
-'
+    Output HDMI dan DisplayPort'
   icon: {fileID: 21300000, guid: 7fd62ebc91ec0774586fc73b169b558f, type: 3}
-  prefab: {fileID: 802912298498153094, guid: d35d5aac1ffa5234e8973781e2ce3bed, type: 3}
+  prefab: {fileID: 93780129215379524, guid: a6ca76e8a7a54c1438331be6e6446ef1, type: 3}
   copies: 1
+  perfTier: 1
+  socket: 
+  watts: 75

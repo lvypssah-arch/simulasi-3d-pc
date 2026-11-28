@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cc55c1a1686941bdbb0467a4308f4, type: 3}
+  m_Name: PD_CPU_Adv
+  m_EditorClassIdentifier: 
+  type: 2
+  displayName: Intel Core i7
+  description: Otak komputer, memproses semua instruksi. Prosesor kelas performa
+    tinggi.
+  specs: '12 inti 20 thread, 5,0 GHz
+
+    TDP 125 W, soket LGA1700'
+  icon: {fileID: 21300000, guid: 83ae555792790954da43632e8d6cab84, type: 3}
+  prefab: {fileID: 8532137019927478138, guid: 7a70935a26cff63458404f4123aaa092, type: 3}
+  copies: 1
+  perfTier: 3
+  socket: LGA1700
+  watts: 125
